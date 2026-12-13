@@ -1,9 +1,4 @@
 # AgentGuard — بازیابی آگاه از خطا برای workflowهای چندمرحله‌ای
-
-پروژه درس سیستم‌های توزیع‌شده (سناریوی ۲: بازتولید/ارزیابی تجربی).
-پروپوزال: سه رویکرد **A** (retry ساده)، **B** (checkpoint + idempotency)، **C** (AgentGuard) روی سه سرویس
-`order → inventory(order_id) → payment(order_id)` با پنج متریک.
-
 ## نصب (Mac / Linux / Windows)
 ```bash
 python -m venv .venv
