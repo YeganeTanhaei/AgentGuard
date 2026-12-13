@@ -1,0 +1,39 @@
+{
+  "paper": "Verified Tool Calls Improve LLM Agent Reliability Under Non-Atomic Failures",
+  "arxiv": "2608.02645v1",
+  "episodes_per_cell": 25,
+  "base_seed": 42,
+  "fault_probabilities": {
+    "low": {
+      "timeout": 0.05,
+      "delayed_visibility": 0.05,
+      "partial_success": 0.03,
+      "conflict": 0.02
+    },
+    "medium": {
+      "timeout": 0.2,
+      "delayed_visibility": 0.15,
+      "partial_success": 0.1,
+      "conflict": 0.05
+    },
+    "high": {
+      "timeout": 0.35,
+      "delayed_visibility": 0.25,
+      "partial_success": 0.15,
+      "conflict": 0.1
+    }
+  },
+  "tasks": [
+    "activate_customer",
+    "record_invoice"
+  ],
+  "main_comparison_runs": 300,
+  "ablation_runs": 75,
+  "max_retries_per_logical_operation": 1,
+  "max_verification_polls": 4,
+  "max_delayed_reads": 3,
+  "poll_backoff_base": 1,
+  "implementation_note": "Independent protocol-level reconstruction; not authors' code. No Gemini/LangGraph agent is run.",
+  "partial_success_assumption": "Same-key replay resumes missing sub-effects in the simulator; validate this assumption against the paper's intended tool semantics.",
+  "delayed_visibility_assumption": "Delayed visibility returns Unknown for the configured number of verification reads before committed effects become visible; polling uses bounded exponential virtual-time backoff, and no retry is issued while the result remains Unknown."
+}

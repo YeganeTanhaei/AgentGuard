@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+.pytest_cache/
+
+# Local environments and caches
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Local databases and environment secrets
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# macOS and IDE files
+.DS_Store
+.idea/
+
+# Nested local backup copy
+/AgentGuard 4_merged/
+
+# Local agent skills linked from virtualenv
+.agents/

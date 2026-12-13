@@ -1,0 +1,4 @@
+task,fault_level,policy,n,success_rate,success_wilson_low,success_wilson_high,duplicate_rate,duplicate_wilson_low,duplicate_wilson_high,mean_tool_attempts,mean_verifications,mean_poll_wait_units,unresolved_rate
+activate_customer,medium,retry_only,25,0.4,0.23403057664190918,0.5926087221487266,0.68,0.48409913734576715,0.8279501248310887,4.04,0,0,0.0
+activate_customer,medium,verification_only,25,0.6,0.40739127785127344,0.7659694233580909,0.0,0.0,0.13319649395317873,2.56,2.32,2.52,0.0
+activate_customer,medium,verify_before_retry,25,0.72,0.5242302810344169,0.8571632616261843,0.0,0.0,0.13319649395317873,2.88,2.52,2.8,0.0
